@@ -1,0 +1,5 @@
+<svg width="120" height="120" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="120" height="120" rx="28" fill="#111827"/>
+  <path d="M28 60C28 44.536 40.536 32 56 32H92V60C92 75.464 79.464 88 64 88H28V60Z" fill="#FBBF24"/>
+  <text x="60" y="66" text-anchor="middle" font-family="Arial" font-size="20" fill="#111827">TP</text>
+</svg>
